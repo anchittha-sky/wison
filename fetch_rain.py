@@ -148,7 +148,7 @@ def main():
         except Exception:
             hist = {"points": []}
     zm = zone_max(rs, now)
-    # ฝนรายชั่วโมงของแต่ละสถานีในเมือง (ใช้ทำแท่ง "วัดจริง" ย้อนหลังในกราฟ) เก็บไว้ 30 ชม.
+    # ฝนรายชั่วโมงของแต่ละสถานีในเมือง (ใช้ทำแท่ง "วัดจริง" ย้อนหลัง และตรวจความแม่นพยากรณ์) เก็บไว้ 54 ชม.
     hr = hist.get("hr") or {}
     for st in rs.get("stations") or []:
         if st.get("zone") != "city" or st.get("rain1") is None or not st.get("time"):
@@ -156,7 +156,7 @@ def main():
         hr.setdefault(st.get("code") or st.get("name"), {})[str(st["time"])[:16]] = st["rain1"]
     for code in list(hr):
         hr[code] = {t: v for t, v in hr[code].items()
-                    if parse_th(t) and (now - parse_th(t)).total_seconds() < 30 * 3600}
+                    if parse_th(t) and (now - parse_th(t)).total_seconds() < 54 * 3600}
         if not hr[code]:
             del hr[code]
     point = {"t": now.isoformat(timespec="minutes"), "wl": wl,
@@ -218,8 +218,93 @@ def air_quality():
         json.dump(out, f, ensure_ascii=False, indent=1)
 
 
+
+# ===== ตรวจความแม่นของพยากรณ์ (verify.json) =====
+# ทุกวัน: ก่อน 06:00 น. บันทึกฝนพยากรณ์ "ทั้งวันนี้" ของแต่ละแบบจำลอง (จุดกลางเมืองหาดใหญ่)
+#        หลังเที่ยงคืน: รวมฝนวัดจริงของเมื่อวานจากเครื่องวัดใน อ.หาดใหญ่ (เฉลี่ยของ 2 สถานีที่ฝนตกมากที่สุด)
+VER_MODELS = {"ecmwf_ifs025": "ECMWF", "gfs_seamless": "GFS", "icon_seamless": "ICON", "jma_seamless": "JMA"}
+VER_LAT, VER_LON = 7.01, 100.47
+VER_KEEP_DAYS = 90
+
+
+def forecast_today():
+    url = ("https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s&daily=precipitation_sum"
+           "&models=%s&forecast_days=1&timezone=Asia%%2FBangkok" % (VER_LAT, VER_LON, ",".join(VER_MODELS)))
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (hatyai-flood-monitor)"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        d = json.loads(r.read().decode("utf-8"))
+    daily = d.get("daily") or {}
+    out = {}
+    for m, label in VER_MODELS.items():
+        v = (daily.get("precipitation_sum_" + m) or [None])[0]
+        if v is not None:
+            out[label] = round(float(v), 1)
+    if not out and (daily.get("precipitation_sum") or [None])[0] is not None:
+        out["ECMWF"] = round(float(daily["precipitation_sum"][0]), 1)
+    return out
+
+
+def observed_day(hr, day):
+    # ฝนรวมของวัน (00:00–24:00) ต่อสถานี จากฝนรายชั่วโมง ใช้เฉพาะสถานีที่มีข้อมูลอย่างน้อย 18 ชม.
+    start = datetime.strptime(day, "%Y-%m-%d").replace(tzinfo=TH)
+    end = start + timedelta(days=1)
+    sums = []
+    for code, rows in hr.items():
+        vals = [v for t, v in rows.items() if v is not None and parse_th(t) and start < parse_th(t) <= end]
+        if len(vals) >= 18:
+            sums.append(sum(vals))
+    if not sums:
+        return None, 0
+    sums.sort(reverse=True)
+    v = (sums[0] + sums[1]) / 2 if len(sums) >= 2 else sums[0]
+    return round(v, 1), len(sums)
+
+
+def verify():
+    now = datetime.now(TH)
+    today = now.strftime("%Y-%m-%d")
+    ver = {"days": {}}
+    if os.path.exists("verify.json"):
+        try:
+            with open("verify.json", encoding="utf-8") as f:
+                ver = json.load(f)
+        except Exception:
+            ver = {"days": {}}
+    days = ver.setdefault("days", {})
+    rec = days.setdefault(today, {})
+    if not rec.get("fc") and now.hour < 6:
+        try:
+            fc = forecast_today()
+            if fc:
+                rec["fc"] = fc
+                rec["fc_at"] = now.isoformat(timespec="minutes")
+        except Exception as e:
+            ver["error"] = str(e)[:200]
+    try:
+        with open("history.json", encoding="utf-8") as f:
+            hr = json.load(f).get("hr") or {}
+    except Exception:
+        hr = {}
+    for day, r in days.items():
+        if day < today and r.get("obs") is None:
+            obs, n = observed_day(hr, day)
+            if obs is not None:
+                r["obs"] = obs
+                r["obs_n"] = n
+    cut = (now - timedelta(days=VER_KEEP_DAYS)).strftime("%Y-%m-%d")
+    ver["days"] = {d: r for d, r in sorted(days.items()) if d >= cut and r}
+    ver["updated"] = now.isoformat(timespec="minutes")
+    ver["models"] = list(VER_MODELS.values())
+    with open("verify.json", "w", encoding="utf-8") as f:
+        json.dump(ver, f, ensure_ascii=False, indent=1)
+
+
 main()
 try:
     air_quality()
+except Exception:
+    pass
+try:
+    verify()
 except Exception:
     pass

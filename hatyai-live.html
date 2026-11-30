@@ -384,6 +384,9 @@ function loadWx(){
 function wIcon(c,day){if(c==null)return "";if(c>=95)return "⛈️";if(c>=80)return day?"🌦️":"🌧️";if(c>=51)return "🌧️";if(c==45||c==48)return "🌫️";if(c==3)return "☁️";if(c>=1)return day?"⛅":"☁️";return day?"☀️":"🌙"}
 function olUrl(m){return "https://api.open-meteo.com/v1/forecast?latitude="+LAT+"&longitude="+LON+"&hourly=temperature_2m,precipitation,precipitation_probability,weather_code,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum&past_days=1&forecast_days=7&timezone=Asia%2FBangkok"+(m?"&models="+m:"")}
 function pick(a,b){if(!a)return b;if(!b)return a;return a.map(function(v,i){return v!=null?v:b[i]})}
+// ปริมาณฝนรวมทั้งวัน แต้มสีตามเกณฑ์กรมอุตุฯ: เล็กน้อย < 10 · ปานกลาง 10–35 · หนัก > 35 มม.
+function rchip(v){var c=v>35?["#1f4e8c","#fff","หนัก"]:v>=10?["#7cc4ff","#0f3b3f","ปานกลาง"]:["#d5dde0","#33464a","เล็กน้อย"];
+ return '<span title="ฝน'+c[2]+'" style="display:inline-block;padding:0 7px;border-radius:999px;background:'+c[0]+';color:'+c[1]+';font-weight:600">'+(v<10?Math.round(v*10)/10:Math.round(v))+' มม.</span>'}
 function loadOutlook(){
  Promise.all([get(olUrl("ecmwf_ifs025")).catch(function(){return null}),get(olUrl()).catch(function(){return null})]).then(function(r){
   var e=r[0],d=r[1],src=e?"ECMWF":"Open-Meteo";if(!e&&!d)throw new Error("x");var base=e||d,h=base.hourly,dl=base.daily,h2=(d||{}).hourly||{},d2=(d||{}).daily||{};
@@ -404,11 +407,11 @@ function loadOutlook(){
   $("olh").innerHTML='<div class="hrow">'+cols+'</div>'+tsvg+'<p class="note" style="margin:6px 0 2px;position:sticky;left:0;display:inline-block">ปริมาณฝน (มม./ชม.)</p>'+rsvg;
   // รายวัน
   var DN=["อาทิตย์","จันทร์","อังคาร","พุธ","พฤหัสฯ","ศุกร์","เสาร์"],today=new Date(now+25200000).toISOString().slice(0,10),rows="";
-  var dpp=pick(dl.precipitation_probability_max,d2.precipitation_probability_max),dwc=pick(dl.weather_code,d2.weather_code),dmx=pick(dl.temperature_2m_max,d2.temperature_2m_max),dmn=pick(dl.temperature_2m_min,d2.temperature_2m_min);
+  var dsum=pick(dl.precipitation_sum,d2.precipitation_sum),dpp=pick(dl.precipitation_probability_max,d2.precipitation_probability_max),dwc=pick(dl.weather_code,d2.weather_code),dmx=pick(dl.temperature_2m_max,d2.temperature_2m_max),dmn=pick(dl.temperature_2m_min,d2.temperature_2m_min);
   dl.time.forEach(function(t,i){var past=t<today,lab=t==today?"วันนี้":past?"เมื่อวาน":DN[new Date(t+"T00:00:00Z").getUTCDay()];
-   rows+='<div class="drow'+(past?" past":"")+'"><b>'+lab+'</b><span class="pp">'+(!past&&dpp[i]!=null?"☂ "+Math.round(dpp[i])+"%":"")+'</span><span class="i">'+wIcon(dwc[i],1)+'</span><span class="tt">'+Math.round(dmx[i])+'° <span>'+Math.round(dmn[i])+'°</span></span></div>'});
+   rows+='<div class="drow'+(past?" past":"")+'"><b>'+lab+'</b><span class="pp">'+(!past&&dpp[i]!=null?"☂ "+Math.round(dpp[i])+"%":"")+(dsum&&dsum[i]!=null?(!past&&dpp[i]!=null?' · ':'')+rchip(dsum[i]):"")+'</span><span class="i">'+wIcon(dwc[i],1)+'</span><span class="tt">'+Math.round(dmx[i])+'° <span>'+Math.round(dmn[i])+'°</span></span></div>'});
   $("old").innerHTML=rows;
-  $("olsrc").textContent="ที่มา: "+(src=="ECMWF"?"แบบจำลอง ECMWF ของศูนย์พยากรณ์อากาศระยะกลางแห่งยุโรป (ผ่าน Open-Meteo)":"แบบจำลองที่ Open-Meteo เลือกให้")+" · ☂ = โอกาสฝนตก · ตัวเลขใต้แท่ง = ปริมาณฝนที่คาดใน 1 ชม. (มม.)";
+  $("olsrc").textContent="ที่มา: "+(src=="ECMWF"?"แบบจำลอง ECMWF ของศูนย์พยากรณ์อากาศระยะกลางแห่งยุโรป (ผ่าน Open-Meteo)":"แบบจำลองที่ Open-Meteo เลือกให้")+" · ☂ = โอกาสฝนตก · มม. ในรายวัน = ฝนรวมทั้งวัน: เทา = เล็กน้อย (< 10) · ฟ้า = ปานกลาง (10–35) · น้ำเงินเข้ม = หนัก (> 35) · ตัวเลขใต้แท่ง = ปริมาณฝนที่คาดใน 1 ชม. (มม.)";
  }).catch(function(){$("olh").innerHTML='<p class="note">ดึงข้อมูลพยากรณ์อากาศไม่สำเร็จ ลองกดรีเฟรชข้อมูล</p>'})}
 // ส่วนแผนที่ในหน้ากรมอุตุฯ (เมื่อเปิดกว้าง 1500): x 271–1229, y 0–826 → ขยายส่วนนี้ให้เต็มกรอบ
 var RX=271,RMW=958,RMH=826;

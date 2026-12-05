@@ -82,6 +82,7 @@ button{margin-top:10px;border:1px solid var(--line);background:var(--card);color
 <div class="top"><div>
 <h1>เฝ้าระวังน้ำท่วม อ.หาดใหญ่</h1>
 <p class="sub" id="upd">กำลังดึงข้อมูล...</p>
+<div id="stalebar" style="display:none;margin:0 0 12px;padding:10px 12px;border-radius:14px;background:#5f6b70;color:#fff;font-size:.88rem;font-weight:600"></div>
 </div>
 <a id="wx" href="https://www.iqair.com/thailand/songkhla/hat-yai/hat-yai-municipality" target="_blank" rel="noopener" aria-label="ค่าฝุ่น US AQI หาดใหญ่ (เปิด IQAir)"><span style="color:var(--mute)">ฝุ่น US AQI</span><br><span id="wx2">–</span></a>
 </div>
@@ -368,6 +369,9 @@ function render(a,b,hj,w,rj){
  var wc=Object.keys(CFG.wl).map(function(k){var q=CFG.wl[k];return k+" "+q.y+" / "+q.r}).join(" · ");
  $("crit").textContent="ฝน เหลือง / แดง (มม.): 24 ชม. "+CFG.r24[0]+" / "+CFG.r24[1]+" · พยากรณ์ 48 ชม. "+CFG.f48[0]+" / "+CFG.f48[1]+" · ต้นน้ำ 24 ชม. "+CFG.up24[0]+" / "+CFG.up24[1]+" · สะสม 3 วัน แดงที่ "+CFG.r72[1]+" (ทั้งในเมืองและต้นน้ำ) · ฝนในเมือง 1 ชม. เหลืองที่ "+CFG.r1[0]+" ระดับน้ำคลอง เหลือง / แดง (ม.รทก.): "+wc+" · ฝนเหลือง 2 ปัจจัย"+(CFG.need2?" จะเป็นแดงเมื่อระดับน้ำคลองเริ่มสูงด้วย":" จะเป็นแดงทันที")+" · เหลืองขณะทะเลสาบสงขลาสูง (≥ "+CFG.lake+" ม.รทก.) จะเป็นแดง · ฝนใช้ค่าวัดจริงจากสถานีเป็นหลัก (ในเมือง = ค่าเฉลี่ยของอันดับ 1 และ 2 ของสถานีใน อ.หาดใหญ่ · ต้นน้ำ = ค่าที่มากกว่าของบ้านม่วงก็องกับบ้านบางศาลา) ถ้าไม่มีจึงใช้แบบจำลอง";
  $("upd").textContent="อัปเดตล่าสุด "+tf(now)+" น. (เวลาไทย)";
+ // แถบเตือนเมื่อระบบดึงข้อมูล (ระดับน้ำ ฝนวัดจริง) ไม่ได้อัปเดตเกิน 2 ชม.
+ var bu=hj&&hj.updated?Date.parse(hj.updated):NaN,age=isNaN(bu)?null:(now-bu)/H,sb=$("stalebar");
+ if(age==null||age>2){sb.style.display="block";sb.textContent="⚠️ ข้อมูลระดับน้ำและฝนวัดจริงไม่ได้อัปเดตมา"+(age==null?"สักพัก":" "+(age<24?Math.floor(age)+" ชม.":Math.floor(age/24)+" วัน"))+(age!=null?" (ล่าสุด "+df(bu)+" "+tf(bu)+" น.)":"")+" · สถานะอาจไม่ตรงกับสถานการณ์จริง ติดตามประกาศทางการประกอบ"}else sb.style.display="none";
 }
 // แปลงค่าฝุ่น PM2.5 (µg/m³) เป็น US AQI ตามเกณฑ์ US EPA (ปรับปรุงปี 2024 แบบเดียวกับที่ IQAir ใช้)
 var AQB=[[0,9,0,50],[9.1,35.4,51,100],[35.5,55.4,101,150],[55.5,125.4,151,200],[125.5,225.4,201,300],[225.5,325.4,301,500]];

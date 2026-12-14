@@ -19,7 +19,8 @@ jobs:
         run: python fetch_rain.py
       - name: Keep Supabase scheduler awake
         continue-on-error: true
-        run: curl -s -o /dev/null -m 20 "https://zbaxvkaztawuetdnmylr.supabase.co/rest/v1/" -H "apikey: sb_publishable_xfIR-zTHrlELQr5OA82V2A_MAoFx5PZ" || true
+        run: |
+          curl -s -o /dev/null -m 20 "https://zbaxvkaztawuetdnmylr.supabase.co/rest/v1/" -H "apikey: sb_publishable_xfIR-zTHrlELQr5OA82V2A_MAoFx5PZ" || true
       - name: Commit result
         run: |
           git config user.name "water-bot"

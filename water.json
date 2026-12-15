@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-15T07:40:12+00:00",
+ "updated": "2026-12-15T08:00:08+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/waterlevel_load",
  "count": 4,
  "records": [
   {
-   "id": 1355085106,
-   "waterlevel_datetime": "2026-12-15 13:00",
+   "id": 1355105295,
+   "waterlevel_datetime": "2026-12-15 14:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "0.82",
-   "waterlevel_msl_previous": "0.80",
+   "waterlevel_msl": "0.86",
+   "waterlevel_msl_previous": "0.82",
    "flow_rate": null,
-   "discharge": "29.60",
+   "discharge": "30.80",
    "storage_percent": null,
    "sort_order": null,
    "station_type": "tele_waterlevel",
@@ -80,99 +80,17 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.33",
+   "diff_wl_bank": "6.29",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227404,
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1355085123,
-   "waterlevel_datetime": "2026-12-15 13:00",
-   "waterlevel_m": null,
-   "waterlevel_msl": "10.25",
-   "waterlevel_msl_previous": "10.22",
-   "flow_rate": null,
-   "discharge": "9.75",
-   "storage_percent": null,
-   "sort_order": null,
-   "station_type": "tele_waterlevel",
-   "agency": {
-    "id": 12,
-    "agency_name": {
-     "th": "กรมชลประทาน ",
-     "en": "Royal Irrigation Department",
-     "jp": ""
-    },
-    "agency_shortname": {
-     "th": "ชป.",
-     "en": "RID",
-     "jp": ""
-    }
-   },
-   "basin": {
-    "id": 24,
-    "basin_code": 20,
-    "basin_name": {
-     "th": "ลุ่มน้ำทะเลสาบสงขลา",
-     "en": "Thale Sap Songkhla Basin"
-    }
-   },
-   "station": {
-    "id": 2585,
-    "tele_station_name": {
-     "th": "บ้านม่วงก็อง"
-    },
-    "tele_station_lat": 6.79663,
-    "tele_station_long": 100.442337,
-    "tele_station_oldcode": "X.173A",
-    "tele_station_type": "tele_waterlevel",
-    "left_bank": 16.955,
-    "right_bank": 16.944,
-    "min_bank": 16.13,
-    "offset": null,
-    "sub_basin_id": 330,
-    "agency_id": 12,
-    "geocode_id": 7863,
-    "hydro_id": 8,
-    "qmax": 272.899994,
-    "is_key_station": true,
-    "warning_level_m": null,
-    "critical_level_m": null,
-    "critical_level_msl": null
-   },
-   "geocode": {
-    "area_code": "5",
-    "area_name": {
-     "th": "ภาคใต้",
-     "en": "South"
-    },
-    "amphoe_code": "10",
-    "amphoe_name": {
-     "th": "สะเดา",
-     "en": "Sadao District"
-    },
-    "tumbon_code": "03",
-    "tumbon_name": {
-     "th": "พังลา",
-     "en": "Phang La"
-    },
-    "province_code": "90",
-    "province_name": {
-     "th": "สงขลา",
-     "en": "Songkhla"
-    }
-   },
-   "diff_wl_bank": "5.88",
-   "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-   "river_gid": 228362,
-   "river_name": "คลองอู่ตะเภา"
-  },
-  {
-   "id": 1355085115,
-   "waterlevel_datetime": "2026-12-15 13:00",
+   "id": 1355105311,
+   "waterlevel_datetime": "2026-12-15 14:00",
    "waterlevel_m": null,
    "waterlevel_msl": "3.12",
-   "waterlevel_msl_previous": "3.11",
+   "waterlevel_msl_previous": "3.12",
    "flow_rate": null,
    "discharge": "56.00",
    "storage_percent": null,
@@ -250,13 +168,13 @@
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1355085202,
-   "waterlevel_datetime": "2026-12-15 13:00",
+   "id": 1355105378,
+   "waterlevel_datetime": "2026-12-15 14:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "4.95",
-   "waterlevel_msl_previous": "4.96",
+   "waterlevel_msl": "4.92",
+   "waterlevel_msl_previous": "4.95",
    "flow_rate": null,
-   "discharge": "12.25",
+   "discharge": "11.50",
    "storage_percent": null,
    "sort_order": null,
    "station_type": "tele_waterlevel",
@@ -326,10 +244,92 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "3.93",
+   "diff_wl_bank": "3.96",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227421,
    "river_name": "คลองหวะ"
+  },
+  {
+   "id": 1355105327,
+   "waterlevel_datetime": "2026-12-15 14:00",
+   "waterlevel_m": null,
+   "waterlevel_msl": "10.28",
+   "waterlevel_msl_previous": "10.25",
+   "flow_rate": null,
+   "discharge": "10.20",
+   "storage_percent": null,
+   "sort_order": null,
+   "station_type": "tele_waterlevel",
+   "agency": {
+    "id": 12,
+    "agency_name": {
+     "th": "กรมชลประทาน ",
+     "en": "Royal Irrigation Department",
+     "jp": ""
+    },
+    "agency_shortname": {
+     "th": "ชป.",
+     "en": "RID",
+     "jp": ""
+    }
+   },
+   "basin": {
+    "id": 24,
+    "basin_code": 20,
+    "basin_name": {
+     "th": "ลุ่มน้ำทะเลสาบสงขลา",
+     "en": "Thale Sap Songkhla Basin"
+    }
+   },
+   "station": {
+    "id": 2585,
+    "tele_station_name": {
+     "th": "บ้านม่วงก็อง"
+    },
+    "tele_station_lat": 6.79663,
+    "tele_station_long": 100.442337,
+    "tele_station_oldcode": "X.173A",
+    "tele_station_type": "tele_waterlevel",
+    "left_bank": 16.955,
+    "right_bank": 16.944,
+    "min_bank": 16.13,
+    "offset": null,
+    "sub_basin_id": 330,
+    "agency_id": 12,
+    "geocode_id": 7863,
+    "hydro_id": 8,
+    "qmax": 272.899994,
+    "is_key_station": true,
+    "warning_level_m": null,
+    "critical_level_m": null,
+    "critical_level_msl": null
+   },
+   "geocode": {
+    "area_code": "5",
+    "area_name": {
+     "th": "ภาคใต้",
+     "en": "South"
+    },
+    "amphoe_code": "10",
+    "amphoe_name": {
+     "th": "สะเดา",
+     "en": "Sadao District"
+    },
+    "tumbon_code": "03",
+    "tumbon_name": {
+     "th": "พังลา",
+     "en": "Phang La"
+    },
+    "province_code": "90",
+    "province_name": {
+     "th": "สงขลา",
+     "en": "Songkhla"
+    }
+   },
+   "diff_wl_bank": "5.85",
+   "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+   "river_gid": 228362,
+   "river_name": "คลองอู่ตะเภา"
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-15T21:40:09+00:00",
+ "updated": "2026-12-15T22:00:08+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/waterlevel_load",
  "count": 4,
  "records": [
   {
-   "id": 1355298654,
+   "id": 1355298695,
    "waterlevel_datetime": "2026-12-16 01:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "1.11",
-   "waterlevel_msl_previous": "1.12",
+   "waterlevel_msl": "4.97",
+   "waterlevel_msl_previous": "4.98",
    "flow_rate": null,
-   "discharge": "38.30",
+   "discharge": "12.75",
    "storage_percent": null,
    "sort_order": null,
    "station_type": "tele_waterlevel",
@@ -36,27 +36,27 @@
     }
    },
    "station": {
-    "id": 2591,
+    "id": 2590,
     "tele_station_name": {
-     "th": "บ้านหาดใหญ่ใน"
+     "th": "บ้านคลองหวะ"
     },
-    "tele_station_lat": 7.00218,
-    "tele_station_long": 100.456062,
-    "tele_station_oldcode": "X.44",
+    "tele_station_lat": 6.98637,
+    "tele_station_long": 100.481857,
+    "tele_station_oldcode": "X.174",
     "tele_station_type": "tele_waterlevel",
-    "left_bank": 8.68,
-    "right_bank": 8.661,
-    "min_bank": 7.15,
+    "left_bank": 8.88,
+    "right_bank": 8.88,
+    "min_bank": 8.88,
     "offset": null,
     "sub_basin_id": 330,
     "agency_id": 12,
-    "geocode_id": 7871,
+    "geocode_id": 7874,
     "hydro_id": 8,
-    "qmax": 481,
+    "qmax": 190.100006,
     "is_key_station": true,
     "warning_level_m": null,
-    "critical_level_m": 7.44,
-    "critical_level_msl": 7.44
+    "critical_level_m": null,
+    "critical_level_msl": null
    },
    "geocode": {
     "area_code": "5",
@@ -69,10 +69,10 @@
      "th": "หาดใหญ่",
      "en": "Hat Yai District"
     },
-    "tumbon_code": "01",
+    "tumbon_code": "04",
     "tumbon_name": {
-     "th": "หาดใหญ่",
-     "en": "Hat Yai"
+     "th": "คอหงส์",
+     "en": "Kho Hong"
     },
     "province_code": "90",
     "province_name": {
@@ -80,10 +80,10 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.04",
+   "diff_wl_bank": "3.91",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-   "river_gid": 227404,
-   "river_name": "คลองอู่ตะเภา"
+   "river_gid": 227421,
+   "river_name": "คลองหวะ"
   },
   {
    "id": 1355298662,
@@ -168,13 +168,13 @@
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1355298695,
+   "id": 1355298654,
    "waterlevel_datetime": "2026-12-16 01:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "4.97",
-   "waterlevel_msl_previous": "4.98",
+   "waterlevel_msl": "1.11",
+   "waterlevel_msl_previous": "1.12",
    "flow_rate": null,
-   "discharge": "12.75",
+   "discharge": "38.30",
    "storage_percent": null,
    "sort_order": null,
    "station_type": "tele_waterlevel",
@@ -200,27 +200,27 @@
     }
    },
    "station": {
-    "id": 2590,
+    "id": 2591,
     "tele_station_name": {
-     "th": "บ้านคลองหวะ"
+     "th": "บ้านหาดใหญ่ใน"
     },
-    "tele_station_lat": 6.98637,
-    "tele_station_long": 100.481857,
-    "tele_station_oldcode": "X.174",
+    "tele_station_lat": 7.00218,
+    "tele_station_long": 100.456062,
+    "tele_station_oldcode": "X.44",
     "tele_station_type": "tele_waterlevel",
-    "left_bank": 8.88,
-    "right_bank": 8.88,
-    "min_bank": 8.88,
+    "left_bank": 8.68,
+    "right_bank": 8.661,
+    "min_bank": 7.15,
     "offset": null,
     "sub_basin_id": 330,
     "agency_id": 12,
-    "geocode_id": 7874,
+    "geocode_id": 7871,
     "hydro_id": 8,
-    "qmax": 190.100006,
+    "qmax": 481,
     "is_key_station": true,
     "warning_level_m": null,
-    "critical_level_m": null,
-    "critical_level_msl": null
+    "critical_level_m": 7.44,
+    "critical_level_msl": 7.44
    },
    "geocode": {
     "area_code": "5",
@@ -233,10 +233,10 @@
      "th": "หาดใหญ่",
      "en": "Hat Yai District"
     },
-    "tumbon_code": "04",
+    "tumbon_code": "01",
     "tumbon_name": {
-     "th": "คอหงส์",
-     "en": "Kho Hong"
+     "th": "หาดใหญ่",
+     "en": "Hat Yai"
     },
     "province_code": "90",
     "province_name": {
@@ -244,10 +244,10 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "3.91",
+   "diff_wl_bank": "6.04",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-   "river_gid": 227421,
-   "river_name": "คลองหวะ"
+   "river_gid": 227404,
+   "river_name": "คลองอู่ตะเภา"
   },
   {
    "id": 1355298670,

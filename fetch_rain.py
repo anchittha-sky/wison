@@ -272,7 +272,7 @@ def verify():
             ver = {"days": {}}
     days = ver.setdefault("days", {})
     rec = days.setdefault(today, {})
-    if not rec.get("fc") and now.hour < 6:
+    if not rec.get("fc") and now.hour < 9:   # ปกติบันทึกก่อน 06:00 ถ้ารอบเช้าพลาด ยอมบันทึกได้ถึง 09:00
         try:
             fc = forecast_today()
             if fc:

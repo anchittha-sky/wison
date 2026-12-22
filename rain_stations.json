@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:30:38+00:00",
+ "updated": "2026-12-22T13:45:29+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -441,7 +441,7 @@
    "lat": 6.665852,
    "lon": 100.318786,
    "rain24": 7.5,
-   "rain1": null,
+   "rain1": 0,
    "time": "2026-12-22 19:00",
    "agency": "ทน.",
    "amphoe": "สะเดา",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:30:34+00:00",
+ "updated": "2026-12-22T04:45:27+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -705,7 +705,7 @@
    "lat": 6.868006,
    "lon": 100.456304,
    "rain24": 2.5,
-   "rain1": null,
+   "rain1": 0,
    "time": "2026-12-22 10:00",
    "agency": "ทน.",
    "amphoe": "หาดใหญ่",

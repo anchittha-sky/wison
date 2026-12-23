@@ -1,19 +1,20 @@
 {
- "updated": "2026-12-23T07:30:36+00:00",
+ "updated": "2026-12-23T07:45:26+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/waterlevel_load",
- "count": 4,
+ "count": 8,
  "records": [
   {
-   "id": 1358347770,
+   "id": 1358358369,
    "waterlevel_datetime": "2026-12-23 13:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "9.81",
-   "waterlevel_msl_previous": "9.81",
-   "flow_rate": null,
-   "discharge": "4.10",
-   "storage_percent": null,
+   "waterlevel_msl": "3.28",
+   "waterlevel_msl_previous": "3.28",
+   "flow_rate": "64.00",
+   "discharge": null,
+   "storage_percent": "33.53",
    "sort_order": null,
    "station_type": "tele_waterlevel",
+   "situation_level": 3,
    "agency": {
     "id": 12,
     "agency_name": {
@@ -36,27 +37,195 @@
     }
    },
    "station": {
-    "id": 2585,
+    "id": 11689115,
+    "tele_station_name": {
+     "th": "บ้านบางศาลา"
+    },
+    "tele_station_lat": 6.93125,
+    "tele_station_long": 100.43986,
+    "tele_station_oldcode": "DEL_ridhydro_X.90",
+    "tele_station_type": "tele_waterlevel",
+    "left_bank": 11.26,
+    "right_bank": 11.25,
+    "min_bank": 11.25,
+    "ground_level": -0.74,
+    "offset": null,
+    "sub_basin_id": 330,
+    "sponsor_by": "ฝ่ายอุทกวิทยากับฝ่ายติดตามและพยากรณ์สถานการณ์น้ำ",
+    "agency_id": 12,
+    "geocode_id": 7882,
+    "hydro_id": null,
+    "qmax": 777.799988,
+    "is_key_station": false,
+    "warning_level_m": null,
+    "critical_level_m": null,
+    "critical_level_msl": 9.34
+   },
+   "geocode": {
+    "area_code": "5",
+    "area_name": {
+     "th": "ภาคใต้",
+     "en": "South"
+    },
+    "amphoe_code": "11",
+    "amphoe_name": {
+     "th": "หาดใหญ่",
+     "en": "Hat Yai District"
+    },
+    "tumbon_code": "16",
+    "tumbon_name": {
+     "th": "บ้านพรุ",
+     "en": "Ban Phru"
+    },
+    "province_code": "90",
+    "province_name": {
+     "th": "สงขลา",
+     "en": "Songkhla"
+    }
+   },
+   "diff_wl_bank": "7.97",
+   "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)"
+  },
+  {
+   "id": 1358358366,
+   "waterlevel_datetime": "2026-12-23 13:00",
+   "waterlevel_m": null,
+   "waterlevel_msl": "0.88",
+   "waterlevel_msl_previous": "0.88",
+   "flow_rate": "31.40",
+   "discharge": null,
+   "storage_percent": "29.28",
+   "sort_order": null,
+   "station_type": "tele_waterlevel",
+   "situation_level": 2,
+   "agency": {
+    "id": 12,
+    "agency_name": {
+     "th": "กรมชลประทาน ",
+     "en": "Royal Irrigation Department",
+     "jp": ""
+    },
+    "agency_shortname": {
+     "th": "ชป.",
+     "en": "RID",
+     "jp": ""
+    }
+   },
+   "basin": {
+    "id": 24,
+    "basin_code": 20,
+    "basin_name": {
+     "th": "ลุ่มน้ำทะเลสาบสงขลา",
+     "en": "Thale Sap Songkhla Basin"
+    }
+   },
+   "station": {
+    "id": 11689112,
+    "tele_station_name": {
+     "th": "บ้านหาดใหญ่ใน"
+    },
+    "tele_station_lat": 7.00218,
+    "tele_station_long": 100.45606,
+    "tele_station_oldcode": "DEL_ridhydro_X.44",
+    "tele_station_type": "tele_waterlevel",
+    "left_bank": 8.68,
+    "right_bank": 8.68,
+    "min_bank": 8.68,
+    "ground_level": -2.35,
+    "offset": null,
+    "sub_basin_id": 330,
+    "sponsor_by": "ฝ่ายอุทกวิทยากับฝ่ายติดตามและพยากรณ์สถานการณ์น้ำ",
+    "agency_id": 12,
+    "geocode_id": 7871,
+    "hydro_id": null,
+    "qmax": 481,
+    "is_key_station": false,
+    "warning_level_m": null,
+    "critical_level_m": null,
+    "critical_level_msl": 7.15
+   },
+   "geocode": {
+    "area_code": "5",
+    "area_name": {
+     "th": "ภาคใต้",
+     "en": "South"
+    },
+    "amphoe_code": "11",
+    "amphoe_name": {
+     "th": "หาดใหญ่",
+     "en": "Hat Yai District"
+    },
+    "tumbon_code": "01",
+    "tumbon_name": {
+     "th": "หาดใหญ่",
+     "en": "Hat Yai"
+    },
+    "province_code": "90",
+    "province_name": {
+     "th": "สงขลา",
+     "en": "Songkhla"
+    }
+   },
+   "diff_wl_bank": "7.80",
+   "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)"
+  },
+  {
+   "id": 1358358360,
+   "waterlevel_datetime": "2026-12-23 13:00",
+   "waterlevel_m": null,
+   "waterlevel_msl": "9.81",
+   "waterlevel_msl_previous": "9.81",
+   "flow_rate": "4.10",
+   "discharge": null,
+   "storage_percent": "11.29",
+   "sort_order": null,
+   "station_type": "tele_waterlevel",
+   "situation_level": 2,
+   "agency": {
+    "id": 12,
+    "agency_name": {
+     "th": "กรมชลประทาน ",
+     "en": "Royal Irrigation Department",
+     "jp": ""
+    },
+    "agency_shortname": {
+     "th": "ชป.",
+     "en": "RID",
+     "jp": ""
+    }
+   },
+   "basin": {
+    "id": 24,
+    "basin_code": 20,
+    "basin_name": {
+     "th": "ลุ่มน้ำทะเลสาบสงขลา",
+     "en": "Thale Sap Songkhla Basin"
+    }
+   },
+   "station": {
+    "id": 11689106,
     "tele_station_name": {
      "th": "บ้านม่วงก็อง"
     },
-    "tele_station_lat": 6.79663,
-    "tele_station_long": 100.442337,
-    "tele_station_oldcode": "X.173A",
+    "tele_station_lat": 6.8232,
+    "tele_station_long": 100.4382,
+    "tele_station_oldcode": "DEL_ridhydro_X.173A",
     "tele_station_type": "tele_waterlevel",
-    "left_bank": 16.955,
-    "right_bank": 16.944,
-    "min_bank": 16.13,
+    "left_bank": 16.97,
+    "right_bank": 16.96,
+    "min_bank": 16.96,
+    "ground_level": 8.9,
     "offset": null,
     "sub_basin_id": 330,
+    "sponsor_by": "ฝ่ายอุทกวิทยากับฝ่ายติดตามและพยากรณ์สถานการณ์น้ำ",
     "agency_id": 12,
     "geocode_id": 7863,
-    "hydro_id": 8,
+    "hydro_id": null,
     "qmax": 272.899994,
-    "is_key_station": true,
+    "is_key_station": false,
     "warning_level_m": null,
     "critical_level_m": null,
-    "critical_level_msl": null
+    "critical_level_msl": 16.13
    },
    "geocode": {
     "area_code": "5",
@@ -80,10 +249,91 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.32",
-   "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
-   "river_gid": 228362,
-   "river_name": "คลองอู่ตะเภา"
+   "diff_wl_bank": "7.15",
+   "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)"
+  },
+  {
+   "id": 1358358361,
+   "waterlevel_datetime": "2026-12-23 13:00",
+   "waterlevel_m": null,
+   "waterlevel_msl": "4.75",
+   "waterlevel_msl_previous": "4.75",
+   "flow_rate": "7.63",
+   "discharge": null,
+   "storage_percent": "11.25",
+   "sort_order": null,
+   "station_type": "tele_waterlevel",
+   "situation_level": 2,
+   "agency": {
+    "id": 12,
+    "agency_name": {
+     "th": "กรมชลประทาน ",
+     "en": "Royal Irrigation Department",
+     "jp": ""
+    },
+    "agency_shortname": {
+     "th": "ชป.",
+     "en": "RID",
+     "jp": ""
+    }
+   },
+   "basin": {
+    "id": 24,
+    "basin_code": 20,
+    "basin_name": {
+     "th": "ลุ่มน้ำทะเลสาบสงขลา",
+     "en": "Thale Sap Songkhla Basin"
+    }
+   },
+   "station": {
+    "id": 11689107,
+    "tele_station_name": {
+     "th": "บ้านคลองหวะ"
+    },
+    "tele_station_lat": 6.98637,
+    "tele_station_long": 100.48187,
+    "tele_station_oldcode": "DEL_ridhydro_X.174",
+    "tele_station_type": "tele_waterlevel",
+    "left_bank": 11.32,
+    "right_bank": 11.22,
+    "min_bank": 11.22,
+    "ground_level": 3.93,
+    "offset": null,
+    "sub_basin_id": 330,
+    "sponsor_by": "ฝ่ายอุทกวิทยากับฝ่ายติดตามและพยากรณ์สถานการณ์น้ำ",
+    "agency_id": 12,
+    "geocode_id": 7874,
+    "hydro_id": null,
+    "qmax": 190.100006,
+    "is_key_station": false,
+    "warning_level_m": null,
+    "critical_level_m": null,
+    "critical_level_msl": 8.88
+   },
+   "geocode": {
+    "area_code": "5",
+    "area_name": {
+     "th": "ภาคใต้",
+     "en": "South"
+    },
+    "amphoe_code": "11",
+    "amphoe_name": {
+     "th": "หาดใหญ่",
+     "en": "Hat Yai District"
+    },
+    "tumbon_code": "04",
+    "tumbon_name": {
+     "th": "คอหงส์",
+     "en": "Kho Hong"
+    },
+    "province_code": "90",
+    "province_name": {
+     "th": "สงขลา",
+     "en": "Songkhla"
+    }
+   },
+   "diff_wl_bank": "6.47",
+   "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)"
   },
   {
    "id": 1358347748,
@@ -165,6 +415,88 @@
    "diff_wl_bank": "6.06",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227685,
+   "river_name": "คลองอู่ตะเภา"
+  },
+  {
+   "id": 1358347770,
+   "waterlevel_datetime": "2026-12-23 13:00",
+   "waterlevel_m": null,
+   "waterlevel_msl": "9.81",
+   "waterlevel_msl_previous": "9.81",
+   "flow_rate": null,
+   "discharge": "4.10",
+   "storage_percent": null,
+   "sort_order": null,
+   "station_type": "tele_waterlevel",
+   "agency": {
+    "id": 12,
+    "agency_name": {
+     "th": "กรมชลประทาน ",
+     "en": "Royal Irrigation Department",
+     "jp": ""
+    },
+    "agency_shortname": {
+     "th": "ชป.",
+     "en": "RID",
+     "jp": ""
+    }
+   },
+   "basin": {
+    "id": 24,
+    "basin_code": 20,
+    "basin_name": {
+     "th": "ลุ่มน้ำทะเลสาบสงขลา",
+     "en": "Thale Sap Songkhla Basin"
+    }
+   },
+   "station": {
+    "id": 2585,
+    "tele_station_name": {
+     "th": "บ้านม่วงก็อง"
+    },
+    "tele_station_lat": 6.79663,
+    "tele_station_long": 100.442337,
+    "tele_station_oldcode": "X.173A",
+    "tele_station_type": "tele_waterlevel",
+    "left_bank": 16.955,
+    "right_bank": 16.944,
+    "min_bank": 16.13,
+    "offset": null,
+    "sub_basin_id": 330,
+    "agency_id": 12,
+    "geocode_id": 7863,
+    "hydro_id": 8,
+    "qmax": 272.899994,
+    "is_key_station": true,
+    "warning_level_m": null,
+    "critical_level_m": null,
+    "critical_level_msl": null
+   },
+   "geocode": {
+    "area_code": "5",
+    "area_name": {
+     "th": "ภาคใต้",
+     "en": "South"
+    },
+    "amphoe_code": "10",
+    "amphoe_name": {
+     "th": "สะเดา",
+     "en": "Sadao District"
+    },
+    "tumbon_code": "03",
+    "tumbon_name": {
+     "th": "พังลา",
+     "en": "Phang La"
+    },
+    "province_code": "90",
+    "province_name": {
+     "th": "สงขลา",
+     "en": "Songkhla"
+    }
+   },
+   "diff_wl_bank": "6.32",
+   "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
+   "river_gid": 228362,
    "river_name": "คลองอู่ตะเภา"
   },
   {

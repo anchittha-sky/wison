@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T03:45:26+00:00",
+ "updated": "2026-12-24T04:00:35+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/waterlevel_load",
  "count": 4,
  "records": [
   {
-   "id": 1358682124,
-   "waterlevel_datetime": "2026-12-24 09:00",
+   "id": 1358700200,
+   "waterlevel_datetime": "2026-12-24 10:00",
    "waterlevel_m": null,
    "waterlevel_msl": "3.34",
    "waterlevel_msl_previous": "3.34",
@@ -89,14 +89,14 @@
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1358682108,
-   "waterlevel_datetime": "2026-12-24 09:00",
+   "id": 1358700178,
+   "waterlevel_datetime": "2026-12-24 10:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "0.66",
-   "waterlevel_msl_previous": "0.64",
+   "waterlevel_msl": "0.70",
+   "waterlevel_msl_previous": "0.66",
    "flow_rate": null,
-   "discharge": "24.80",
-   "storage_percent": "31.68",
+   "discharge": "26.00",
+   "storage_percent": "32.11",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 3,
@@ -168,14 +168,14 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.49",
+   "diff_wl_bank": "6.45",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227404,
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1358682191,
-   "waterlevel_datetime": "2026-12-24 09:00",
+   "id": 1358700278,
+   "waterlevel_datetime": "2026-12-24 10:00",
    "waterlevel_m": null,
    "waterlevel_msl": "4.80",
    "waterlevel_msl_previous": "4.80",
@@ -259,14 +259,14 @@
    "river_name": "คลองหวะ"
   },
   {
-   "id": 1358682140,
-   "waterlevel_datetime": "2026-12-24 09:00",
+   "id": 1358700217,
+   "waterlevel_datetime": "2026-12-24 10:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "9.81",
+   "waterlevel_msl": "9.80",
    "waterlevel_msl_previous": "9.81",
    "flow_rate": null,
-   "discharge": "4.10",
-   "storage_percent": "12.59",
+   "discharge": "4.00",
+   "storage_percent": "12.45",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 2,
@@ -338,7 +338,7 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.32",
+   "diff_wl_bank": "6.33",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 228362,
    "river_name": "คลองอู่ตะเภา"

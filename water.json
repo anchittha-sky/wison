@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-24T22:45:25+00:00",
+ "updated": "2026-12-24T23:00:38+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/waterlevel_load",
  "count": 4,
  "records": [
   {
-   "id": 1359010652,
-   "waterlevel_datetime": "2026-12-25 04:00",
+   "id": 1359024210,
+   "waterlevel_datetime": "2026-12-25 05:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "2.94",
-   "waterlevel_msl_previous": "2.97",
+   "waterlevel_msl": "2.91",
+   "waterlevel_msl_previous": "2.94",
    "flow_rate": null,
-   "discharge": "47.00",
-   "storage_percent": "36.51",
+   "discharge": "45.50",
+   "storage_percent": "36.21",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 3,
@@ -83,20 +83,20 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.40",
+   "diff_wl_bank": "6.43",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227685,
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1359010645,
-   "waterlevel_datetime": "2026-12-25 04:00",
+   "id": 1359024203,
+   "waterlevel_datetime": "2026-12-25 05:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "0.97",
-   "waterlevel_msl_previous": "1.00",
+   "waterlevel_msl": "0.94",
+   "waterlevel_msl_previous": "0.97",
    "flow_rate": null,
-   "discharge": "34.10",
-   "storage_percent": "34.95",
+   "discharge": "33.20",
+   "storage_percent": "34.63",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 3,
@@ -168,14 +168,14 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.18",
+   "diff_wl_bank": "6.21",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227404,
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1359010683,
-   "waterlevel_datetime": "2026-12-25 04:00",
+   "id": 1359024241,
+   "waterlevel_datetime": "2026-12-25 05:00",
    "waterlevel_m": null,
    "waterlevel_msl": "4.90",
    "waterlevel_msl_previous": "4.90",
@@ -259,11 +259,11 @@
    "river_name": "คลองหวะ"
   },
   {
-   "id": 1359010659,
-   "waterlevel_datetime": "2026-12-25 04:00",
+   "id": 1359024217,
+   "waterlevel_datetime": "2026-12-25 05:00",
    "waterlevel_m": null,
    "waterlevel_msl": "9.80",
-   "waterlevel_msl_previous": "9.81",
+   "waterlevel_msl_previous": "9.80",
    "flow_rate": null,
    "discharge": "4.00",
    "storage_percent": "12.45",

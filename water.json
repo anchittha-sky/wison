@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-26T13:45:28+00:00",
+ "updated": "2026-12-26T14:00:46+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/waterlevel_load",
  "count": 4,
  "records": [
   {
-   "id": 1359661459,
-   "waterlevel_datetime": "2026-12-26 19:00",
+   "id": 1359679114,
+   "waterlevel_datetime": "2026-12-26 20:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "3.10",
-   "waterlevel_msl_previous": "3.06",
+   "waterlevel_msl": "3.15",
+   "waterlevel_msl_previous": "3.10",
    "flow_rate": null,
-   "discharge": "55.00",
-   "storage_percent": "38.10",
+   "discharge": "57.50",
+   "storage_percent": "38.59",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 3,
@@ -83,20 +83,20 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.24",
+   "diff_wl_bank": "6.19",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227685,
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1359661452,
-   "waterlevel_datetime": "2026-12-26 19:00",
+   "id": 1359679107,
+   "waterlevel_datetime": "2026-12-26 20:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "0.90",
+   "waterlevel_msl": "0.89",
    "waterlevel_msl_previous": "0.90",
    "flow_rate": null,
-   "discharge": "32.00",
-   "storage_percent": "34.21",
+   "discharge": "31.70",
+   "storage_percent": "34.11",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 3,
@@ -168,20 +168,20 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.25",
+   "diff_wl_bank": "6.26",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227404,
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1359661491,
-   "waterlevel_datetime": "2026-12-26 19:00",
+   "id": 1359679146,
+   "waterlevel_datetime": "2026-12-26 20:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "5.13",
-   "waterlevel_msl_previous": "5.10",
+   "waterlevel_msl": "5.15",
+   "waterlevel_msl_previous": "5.13",
    "flow_rate": null,
-   "discharge": "16.75",
-   "storage_percent": "24.24",
+   "discharge": "17.25",
+   "storage_percent": "24.65",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 2,
@@ -253,20 +253,20 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "3.75",
+   "diff_wl_bank": "3.73",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227421,
    "river_name": "คลองหวะ"
   },
   {
-   "id": 1359661466,
-   "waterlevel_datetime": "2026-12-26 19:00",
+   "id": 1359679121,
+   "waterlevel_datetime": "2026-12-26 20:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "9.78",
-   "waterlevel_msl_previous": "9.79",
+   "waterlevel_msl": "9.79",
+   "waterlevel_msl_previous": "9.78",
    "flow_rate": null,
-   "discharge": "3.80",
-   "storage_percent": "12.17",
+   "discharge": "3.90",
+   "storage_percent": "12.31",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 2,
@@ -338,7 +338,7 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.35",
+   "diff_wl_bank": "6.34",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 228362,
    "river_name": "คลองอู่ตะเภา"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:45:29+00:00",
+ "updated": "2026-12-26T17:01:01+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -280,18 +280,6 @@
    "zone": "city"
   },
   {
-   "code": "STN0211",
-   "name": "บ้านไร่",
-   "lat": 7.047374,
-   "lon": 100.629514,
-   "rain24": 35,
-   "rain1": 0,
-   "time": "2026-12-26 22:00",
-   "agency": "ทน.",
-   "amphoe": "เมืองสงขลา",
-   "zone": null
-  },
-  {
    "code": "STN1799",
    "name": "บ้านควนเนียง",
    "lat": 6.835284,
@@ -302,6 +290,18 @@
    "agency": "ทน.",
    "amphoe": "หาดใหญ่",
    "zone": "city"
+  },
+  {
+   "code": "STN0211",
+   "name": "บ้านไร่",
+   "lat": 7.047374,
+   "lon": 100.629514,
+   "rain24": 35,
+   "rain1": 0,
+   "time": "2026-12-26 22:00",
+   "agency": "ทน.",
+   "amphoe": "เมืองสงขลา",
+   "zone": null
   },
   {
    "code": "STN0063",
@@ -556,18 +556,6 @@
    "zone": null
   },
   {
-   "code": "TSL25",
-   "name": "ปตร.หน้าควน",
-   "lat": 6.98573,
-   "lon": 100.459,
-   "rain24": 23,
-   "rain1": 0,
-   "time": "2026-12-26 22:00",
-   "agency": "ชป.",
-   "amphoe": "หาดใหญ่",
-   "zone": "city"
-  },
-  {
    "code": "TSL23",
    "name": "วัดควนเนียง",
    "lat": 6.833256,
@@ -580,16 +568,16 @@
    "zone": "city"
   },
   {
-   "code": "STN0152",
-   "name": "บ้านบาโรย",
-   "lat": 6.774554,
-   "lon": 100.230542,
-   "rain24": 22,
+   "code": "TSL25",
+   "name": "ปตร.หน้าควน",
+   "lat": 6.98573,
+   "lon": 100.459,
+   "rain24": 23,
    "rain1": 0,
    "time": "2026-12-26 22:00",
-   "agency": "ทน.",
-   "amphoe": "สะเดา",
-   "zone": null
+   "agency": "ชป.",
+   "amphoe": "หาดใหญ่",
+   "zone": "city"
   },
   {
    "code": "TSL28",
@@ -601,6 +589,18 @@
    "time": "2026-12-26 22:00",
    "agency": "ชป.",
    "amphoe": "บางกล่ำ",
+   "zone": null
+  },
+  {
+   "code": "STN0152",
+   "name": "บ้านบาโรย",
+   "lat": 6.774554,
+   "lon": 100.230542,
+   "rain24": 22,
+   "rain1": 0,
+   "time": "2026-12-26 22:00",
+   "agency": "ทน.",
+   "amphoe": "สะเดา",
    "zone": null
   },
   {

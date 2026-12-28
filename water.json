@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-28T05:45:24+00:00",
+ "updated": "2026-12-28T06:00:38+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/waterlevel_load",
  "count": 4,
  "records": [
   {
-   "id": 1360306961,
-   "waterlevel_datetime": "2026-12-28 11:00",
+   "id": 1360324604,
+   "waterlevel_datetime": "2026-12-28 12:00",
    "waterlevel_m": null,
-   "waterlevel_msl": "2.75",
-   "waterlevel_msl_previous": "2.78",
+   "waterlevel_msl": "2.73",
+   "waterlevel_msl_previous": "2.75",
    "flow_rate": null,
-   "discharge": "37.50",
-   "storage_percent": "34.62",
+   "discharge": "36.50",
+   "storage_percent": "34.42",
    "sort_order": null,
    "station_type": "tele_waterlevel",
    "situation_level": 3,
@@ -83,17 +83,17 @@
      "en": "Songkhla"
     }
    },
-   "diff_wl_bank": "6.59",
+   "diff_wl_bank": "6.61",
    "diff_wl_bank_text": "ต่ำกว่าตลิ่ง (ม.)",
    "river_gid": 227685,
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1360306942,
-   "waterlevel_datetime": "2026-12-28 11:00",
+   "id": 1360324587,
+   "waterlevel_datetime": "2026-12-28 12:00",
    "waterlevel_m": null,
    "waterlevel_msl": "0.87",
-   "waterlevel_msl_previous": "0.88",
+   "waterlevel_msl_previous": "0.87",
    "flow_rate": null,
    "discharge": "31.10",
    "storage_percent": "33.89",
@@ -174,11 +174,11 @@
    "river_name": "คลองอู่ตะเภา"
   },
   {
-   "id": 1360307037,
-   "waterlevel_datetime": "2026-12-28 11:00",
+   "id": 1360324683,
+   "waterlevel_datetime": "2026-12-28 12:00",
    "waterlevel_m": null,
    "waterlevel_msl": "5.08",
-   "waterlevel_msl_previous": "5.09",
+   "waterlevel_msl_previous": "5.08",
    "flow_rate": null,
    "discharge": "15.50",
    "storage_percent": "23.23",
@@ -259,11 +259,11 @@
    "river_name": "คลองหวะ"
   },
   {
-   "id": 1360306981,
-   "waterlevel_datetime": "2026-12-28 11:00",
+   "id": 1360324624,
+   "waterlevel_datetime": "2026-12-28 12:00",
    "waterlevel_m": null,
    "waterlevel_msl": "9.87",
-   "waterlevel_msl_previous": "9.88",
+   "waterlevel_msl_previous": "9.87",
    "flow_rate": null,
    "discharge": "4.70",
    "storage_percent": "13.42",

@@ -163,7 +163,7 @@ def main():
              "rc": zm["city"], "ru": zm["up"], "lake": lake["v"] if lake else None}
     pts = [p for p in hist.get("points", [])
            if (now - datetime.fromisoformat(p["t"])).total_seconds() < KEEP_HOURS * 3600]
-    if pts and (now - datetime.fromisoformat(pts[-1]["t"])).total_seconds() < 20 * 60:
+    if pts and (now - datetime.fromisoformat(pts[-1]["t"])).total_seconds() < 5 * 60:   # เขียนทับเฉพาะรอบที่ซ้อนกัน (ห่างไม่ถึง 5 นาที)
         pts[-1] = point
     else:
         pts.append(point)

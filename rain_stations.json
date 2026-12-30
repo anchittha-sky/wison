@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:45:31+00:00",
+ "updated": "2026-12-30T03:00:44+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -16,18 +16,6 @@
    "zone": null
   },
   {
-   "code": "STN09",
-   "name": "สถานี X.173A",
-   "lat": 6.823388,
-   "lon": 100.438339,
-   "rain24": 1,
-   "rain1": 0,
-   "time": "2026-12-30 08:00",
-   "agency": "ชป.",
-   "amphoe": "สะเดา",
-   "zone": "up"
-  },
-  {
    "code": "TSL28",
    "name": "ปตร.ท่าช้าง-บางกล่ำ",
    "lat": 7.127928,
@@ -38,6 +26,18 @@
    "agency": "ชป.",
    "amphoe": "บางกล่ำ",
    "zone": null
+  },
+  {
+   "code": "STN09",
+   "name": "สถานี X.173A",
+   "lat": 6.823388,
+   "lon": 100.438339,
+   "rain24": 1,
+   "rain1": 0,
+   "time": "2026-12-30 08:00",
+   "agency": "ชป.",
+   "amphoe": "สะเดา",
+   "zone": "up"
   },
   {
    "code": "TSL38",
@@ -76,18 +76,6 @@
    "zone": "city"
   },
   {
-   "code": "STN1692",
-   "name": "บ้านปลายคลอง",
-   "lat": 6.696497,
-   "lon": 100.586443,
-   "rain24": 0.5,
-   "rain1": 0.5,
-   "time": "2026-12-30 08:00",
-   "agency": "ทน.",
-   "amphoe": "นาทวี",
-   "zone": null
-  },
-  {
    "code": "STN0212",
    "name": "บ้านควนไม้ไผ่",
    "lat": 6.919856,
@@ -97,6 +85,18 @@
    "time": "2026-12-30 08:00",
    "agency": "ทน.",
    "amphoe": "จะนะ",
+   "zone": null
+  },
+  {
+   "code": "STN1692",
+   "name": "บ้านปลายคลอง",
+   "lat": 6.696497,
+   "lon": 100.586443,
+   "rain24": 0.5,
+   "rain1": 0.5,
+   "time": "2026-12-30 08:00",
+   "agency": "ทน.",
+   "amphoe": "นาทวี",
    "zone": null
   },
   {

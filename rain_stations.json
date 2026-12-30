@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:45:30+00:00",
+ "updated": "2026-12-30T05:00:45+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 81,
  "stations": [
@@ -16,18 +16,6 @@
    "zone": null
   },
   {
-   "code": "STN1799",
-   "name": "บ้านควนเนียง",
-   "lat": 6.835284,
-   "lon": 100.498648,
-   "rain24": 1,
-   "rain1": 0,
-   "time": "2026-12-30 10:00",
-   "agency": "ทน.",
-   "amphoe": "หาดใหญ่",
-   "zone": "city"
-  },
-  {
    "code": "STN1692",
    "name": "บ้านปลายคลอง",
    "lat": 6.696497,
@@ -40,14 +28,14 @@
    "zone": null
   },
   {
-   "code": "TSL38",
-   "name": "คลองตงตอนล่าง",
-   "lat": 6.848806,
-   "lon": 100.471146,
+   "code": "STN1799",
+   "name": "บ้านควนเนียง",
+   "lat": 6.835284,
+   "lon": 100.498648,
    "rain24": 1,
    "rain1": 0,
    "time": "2026-12-30 10:00",
-   "agency": "ชป.",
+   "agency": "ทน.",
    "amphoe": "หาดใหญ่",
    "zone": "city"
   },
@@ -62,6 +50,18 @@
    "agency": "ชป.",
    "amphoe": "สะเดา",
    "zone": "up"
+  },
+  {
+   "code": "TSL38",
+   "name": "คลองตงตอนล่าง",
+   "lat": 6.848806,
+   "lon": 100.471146,
+   "rain24": 1,
+   "rain1": 0,
+   "time": "2026-12-30 10:00",
+   "agency": "ชป.",
+   "amphoe": "หาดใหญ่",
+   "zone": "city"
   },
   {
    "code": "TSL28",

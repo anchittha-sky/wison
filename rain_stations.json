@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:55:32+00:00",
+ "updated": "2027-01-01T23:00:39+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -28,18 +28,6 @@
    "zone": null
   },
   {
-   "code": "STN2214",
-   "name": "บ้านยางงาม (บ้านทุ่งปราบ)",
-   "lat": 7.160262,
-   "lon": 100.376721,
-   "rain24": 0.5,
-   "rain1": 0,
-   "time": "2027-01-02 04:00",
-   "agency": "ทน.",
-   "amphoe": "ควนเนียง",
-   "zone": null
-  },
-  {
    "code": "STN0710",
    "name": "บ้านท่าจีน",
    "lat": 7.097187,
@@ -50,6 +38,18 @@
    "agency": "ทน.",
    "amphoe": "หาดใหญ่",
    "zone": "city"
+  },
+  {
+   "code": "STN2214",
+   "name": "บ้านยางงาม (บ้านทุ่งปราบ)",
+   "lat": 7.160262,
+   "lon": 100.376721,
+   "rain24": 0.5,
+   "rain1": 0,
+   "time": "2027-01-02 04:00",
+   "agency": "ทน.",
+   "amphoe": "ควนเนียง",
+   "zone": null
   },
   {
    "code": "MOU502",

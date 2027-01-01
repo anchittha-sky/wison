@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:45:24+00:00",
+ "updated": "2027-01-01T11:00:36+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -64,18 +64,6 @@
    "zone": "city"
   },
   {
-   "code": "HDY009",
-   "name": "ท้ายปตร.บางหยี",
-   "lat": 7.133623,
-   "lon": 100.43394,
-   "rain24": 0.2,
-   "rain1": 0,
-   "time": "2027-01-01 17:00",
-   "agency": "สสน.",
-   "amphoe": "ควนเนียง",
-   "zone": null
-  },
-  {
    "code": "48568",
    "name": "สงขลา",
    "lat": 7.18211,
@@ -97,6 +85,18 @@
    "time": "2027-01-01 17:00",
    "agency": "สสน.",
    "amphoe": "บางกล่ำ",
+   "zone": null
+  },
+  {
+   "code": "HDY009",
+   "name": "ท้ายปตร.บางหยี",
+   "lat": 7.133623,
+   "lon": 100.43394,
+   "rain24": 0.2,
+   "rain1": 0,
+   "time": "2027-01-01 17:00",
+   "agency": "สสน.",
+   "amphoe": "ควนเนียง",
    "zone": null
   },
   {

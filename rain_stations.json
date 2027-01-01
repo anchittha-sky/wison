@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:45:27+00:00",
+ "updated": "2027-01-01T07:00:38+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -26,6 +26,18 @@
    "agency": "ชป.",
    "amphoe": "รัตภูมิ",
    "zone": null
+  },
+  {
+   "code": "STN0710",
+   "name": "บ้านท่าจีน",
+   "lat": 7.097187,
+   "lon": 100.537102,
+   "rain24": 0.5,
+   "rain1": 0,
+   "time": "2027-01-01 12:00",
+   "agency": "ทน.",
+   "amphoe": "หาดใหญ่",
+   "zone": "city"
   },
   {
    "code": "STN1621",
@@ -62,18 +74,6 @@
    "agency": "ทน.",
    "amphoe": "ควนเนียง",
    "zone": null
-  },
-  {
-   "code": "STN0710",
-   "name": "บ้านท่าจีน",
-   "lat": 7.097187,
-   "lon": 100.537102,
-   "rain24": 0.5,
-   "rain1": 0,
-   "time": "2027-01-01 12:00",
-   "agency": "ทน.",
-   "amphoe": "หาดใหญ่",
-   "zone": "city"
   },
   {
    "code": "SLA007",

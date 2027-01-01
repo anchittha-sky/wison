@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:45:25+00:00",
+ "updated": "2027-01-01T20:00:39+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -28,18 +28,6 @@
    "zone": null
   },
   {
-   "code": "STN2214",
-   "name": "บ้านยางงาม (บ้านทุ่งปราบ)",
-   "lat": 7.160262,
-   "lon": 100.376721,
-   "rain24": 0.5,
-   "rain1": 0,
-   "time": "2027-01-02 01:00",
-   "agency": "ทน.",
-   "amphoe": "ควนเนียง",
-   "zone": null
-  },
-  {
    "code": "TSL28",
    "name": "ปตร.ท่าช้าง-บางกล่ำ",
    "lat": 7.127928,
@@ -62,6 +50,18 @@
    "agency": "ทน.",
    "amphoe": "หาดใหญ่",
    "zone": "city"
+  },
+  {
+   "code": "STN2214",
+   "name": "บ้านยางงาม (บ้านทุ่งปราบ)",
+   "lat": 7.160262,
+   "lon": 100.376721,
+   "rain24": 0.5,
+   "rain1": 0,
+   "time": "2027-01-02 01:00",
+   "agency": "ทน.",
+   "amphoe": "ควนเนียง",
+   "zone": null
   },
   {
    "code": "HDY009",

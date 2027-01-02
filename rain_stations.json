@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:00:42+00:00",
+ "updated": "2027-01-02T03:15:25+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -8,9 +8,9 @@
    "name": "ที่ทำการเขตรักษาพันธุ์สัตว์ป่าโตนงาช้าง",
    "lat": 6.943634,
    "lon": 100.250435,
-   "rain24": 0.4,
-   "rain1": 0,
-   "time": "2027-01-02 09:00",
+   "rain24": 0.6,
+   "rain1": 0.2,
+   "time": "2027-01-02 10:00",
    "agency": "พพภ",
    "amphoe": "หาดใหญ่",
    "zone": "city"
@@ -358,7 +358,7 @@
    "lon": 100.58906,
    "rain24": 0,
    "rain1": null,
-   "time": "2027-01-02 08:00",
+   "time": "2027-01-02 09:00",
    "agency": "พพภ",
    "amphoe": "สะเดา",
    "zone": null

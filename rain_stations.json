@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:00:38+00:00",
+ "updated": "2027-01-02T01:15:24+00:00",
  "source": "https://api-v3.thaiwater.net/api/v1/thaiwater30/public/rain_24h",
  "count": 80,
  "stations": [
@@ -10,7 +10,7 @@
    "lon": 100.250435,
    "rain24": 0.4,
    "rain1": 0,
-   "time": "2027-01-02 07:00",
+   "time": "2027-01-02 08:00",
    "agency": "พพภ",
    "amphoe": "หาดใหญ่",
    "zone": "city"
@@ -105,8 +105,8 @@
    "lat": 6.931234,
    "lon": 100.43985,
    "rain24": 0,
-   "rain1": 0,
-   "time": "2027-01-02 05:00",
+   "rain1": null,
+   "time": "2027-01-02 07:00",
    "agency": "สสน.",
    "amphoe": "คลองหอยโข่ง",
    "zone": "up"
